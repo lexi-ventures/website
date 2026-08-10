@@ -15,10 +15,18 @@ REPO = sys.argv[1]
 OUT = sys.argv[2]
 
 W, H = 1200, 630
-# The wordmark PNG is opaque black type on a flat (239,239,239) field -- it has no alpha at all.
-# Matching the card background to that exact value seats it seamlessly with no keying artifacts,
-# and is one step off the site's #eeeeee, which is imperceptible.
-BG = (239, 239, 239)
+
+# The site background. The wordmark PNG is opaque black type on a flat (239,239,239) field --
+# it has no alpha at all -- so its own field is remapped to BG below rather than the card being
+# bent to match the logo. Pass a third argument to override, e.g. "239,239,239".
+BG = (238, 238, 238)  # #eeeeee
+if len(sys.argv) > 3:
+    BG = tuple(int(v) for v in sys.argv[3].split(","))
+
+# Set to 0 to skip the remap and show the raw seam (used for comparison only).
+REMAP_LOGO_FIELD = int(sys.argv[4]) if len(sys.argv) > 4 else 1
+
+LOGO_FIELD = 239  # the flat value filling the wordmark PNG's background
 INK = (26, 26, 26)         # #1a1a1a
 ACCENT = (89, 13, 46)      # #590d2e
 MUTED = (90, 90, 90)
@@ -36,7 +44,16 @@ cell = cell.resize((cell_w, cell_h), Image.LANCZOS)
 card.paste(cell, (W - cell_w - 20, (H - cell_h) // 2), cell)
 
 # --- wordmark ----------------------------------------------------------------
-logo = Image.open("%s/_originals/LexiVenturesLogo.png" % REPO).convert("RGBA")
+logo = Image.open("%s/_originals/LexiVenturesLogo.png" % REPO).convert("RGB")
+if REMAP_LOGO_FIELD:
+    # Repaint the flat field to the card background before downscaling, so the resample blends
+    # the type against the final colour and no rectangle survives. Done per channel on the
+    # full-resolution original, where the field is exactly LOGO_FIELD everywhere.
+    logo = Image.merge("RGB", [
+        ch.point(lambda v, t=BG[i]: t if v == LOGO_FIELD else v)
+        for i, ch in enumerate(logo.split())
+    ])
+logo = logo.convert("RGBA")
 logo_w = 360
 logo_h = round(logo.height * logo_w / logo.width)
 logo = logo.resize((logo_w, logo_h), Image.LANCZOS)
