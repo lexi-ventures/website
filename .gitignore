@@ -1,0 +1,7 @@
+# macOS Finder metadata
+.DS_Store
+._*
+
+# Jekyll build output (GitHub Pages builds this server-side)
+_site/
+.jekyll-cache/
