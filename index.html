@@ -1,419 +1,287 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lexi Ventures | Genetic Engineering Capital</title>
-    
-    <meta name="description" content="Lexi Ventures provides seed funding for genetic engineering startups writing the code of life around DNA, RNA, Cells, and 'Omics.">
-
-    <link rel="canonical" href="https://www.lexi.vc/">
-
-    <!-- Open Graph: controls the preview card when the site is shared on LinkedIn, Substack, Slack, etc. -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Lexi Ventures">
-    <meta property="og:url" content="https://www.lexi.vc/">
-    <meta property="og:title" content="Lexi Ventures | Genetic Engineering Capital">
-    <meta property="og:description" content="Seed funding for genetic engineering startups writing the code of life around DNA, RNA, Cells, and 'Omics.">
-    <!-- Purpose-built 1200x630 card. Regenerate with _originals/make_og_card.py (not published). -->
-    <meta property="og:image" content="https://www.lexi.vc/og-card.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Lexi Ventures - Genetic Engineering Capital. We back the engineers writing the code of life.">
-
-    <!-- X/Twitter reuses the og: tags above for title, description, and image -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@lexiventures">
-
-    <link rel="icon" type="image/png" href="favicon.png">
-    
-    <!-- Version pinned: the unpinned URL redirects to whatever Tailwind ships next, which would
-         restyle this page with no commit here. Bump deliberately. -->
-    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <style>
-        /* Base styles - Set Montserrat as default and enable smooth scrolling */
-        html { 
-            scroll-behavior: smooth; 
-            scroll-padding-top: 100px; /* Prevents sticky header from covering section titles */
-        }
-        body { background-color: #eeeeee; color: #1a1a1a; position: relative; font-family: 'Montserrat', sans-serif; }
-        .font-heading { font-family: 'Montserrat', sans-serif; letter-spacing: -0.02em; }
-
-        /* Custom Colors */
-        .accent-text { color: #590d2e; }
-
-        /* Animation: Fade In for Hero Text */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .animate-fade-in {
-            animation: fadeIn 1s ease-out forwards;
-            opacity: 0;
-        }
-
-        /* Target Section Pulse */
-        @keyframes targetPulse {
-            0% { box-shadow: inset 0 0 0 9999px rgba(89, 13, 46, 0.15); }
-            100% { box-shadow: inset 0 0 0 9999px rgba(89, 13, 46, 0); }
-        }
-        
-        /* Class controlled by JS */
-        .pulse-active {
-            animation: targetPulse 1.5s ease-out forwards;
-        }
-    </style>
+<meta charset="utf-8">
+<script>document.documentElement.className = "js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lexi Ventures</title>
+<meta name="description" content="Lexi Ventures is a VC firm investing in Seed-stage biotech startups enabled by genetic engineering.">
+<link rel="canonical" href="https://www.lexi.vc/">
+<meta name="theme-color" content="#eeeeee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lexi Ventures">
+<meta property="og:url" content="https://www.lexi.vc/">
+<meta property="og:title" content="Lexi Ventures">
+<meta property="og:description" content="Lexi Ventures is a VC firm investing in Seed-stage biotech startups enabled by genetic engineering.">
+<meta property="og:image" content="https://www.lexi.vc/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lexi Ventures invests in biotech enabled by genetic engineering.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@lexiventures">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Lexi Ventures","url":"https://www.lexi.vc/","logo":"https://www.lexi.vc/apple-touch-icon.png","description":"Lexi Ventures is a VC firm investing in Seed-stage biotech startups enabled by genetic engineering.","sameAs":["https://www.linkedin.com/company/lexi-ventures/","https://x.com/lexiventures","https://lexiventures.substack.com/","https://luma.com/LexiVentures"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, declarative, a scientific paper rather than a magazine
+   IDEA: the firm's deck, unrolled into one scroll
+   PICTURE: the deck's wave diagram, computers to genetics, genetics in plum
+   COLOUR and TYPE: #eeeeee ground, black ink, plum #882255, green #307030; IM Fell wordmark image, Montserrat
+   LAYOUT: full-width bands, content to 1120px, thin green wave rule between sections */
+:root{color-scheme:light;--bg:#eeeeee;--ink:#111;--muted:#555;--plum:#882255;--green:#307030;--card:#fff;--line:#d6d6d6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--plum)}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;font-weight:600;margin:0 0 24px;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:18px;font-weight:600;margin:0 0 6px}
+p{margin:0 0 14px;max-width:66ch}
+nav{position:sticky;top:0;z-index:5;background:rgba(238,238,238,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);position:relative}
+.menu{display:none;background:none;border:0;padding:10px;margin:-10px -10px -10px 0;color:var(--ink);cursor:pointer}
+.menu svg{width:24px;height:24px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;display:block}
+nav .slot{display:block;width:130px;height:28px}
+nav .slot img{width:100%;height:auto;margin-top:1px}
+.js nav .slot img{display:none}
+.fly{position:fixed;top:0;left:0;z-index:6;transform-origin:0 0;will-change:transform;pointer-events:none}
+.fly.docked{pointer-events:auto;cursor:pointer}
+nav ul{display:flex;gap:clamp(12px,2.4vw,28px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
+nav ul a:hover,nav ul a:focus-visible{color:var(--plum)}
+.hero{text-align:center;padding-bottom:clamp(24px,4vw,48px)}
+.hero .mark{width:min(560px,86%);margin:clamp(12px,3vw,32px) auto 28px}
+.hero .line{font-size:clamp(18px,2.2vw,24px);font-weight:500;max-width:34ch;margin:clamp(16px,3vw,28px) auto 0;text-wrap:balance}
+.hero .tag{font-size:clamp(16px,1.8vw,20px);font-weight:400;color:var(--muted);margin:0 auto;line-height:1.4}
+.hero .waves{width:min(1120px,100%);margin:clamp(12px,3vw,28px) auto 0}
+.rule{height:28px;max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+.rule svg{width:100%;height:28px;display:block}
+.why{text-align:center}
+.why .big{font-size:clamp(19px,2.3vw,26px);font-weight:600;line-height:1.2;margin:0 auto 14px;max-width:none;text-wrap:balance}
+.why .big span,.why .sub span{white-space:nowrap}
+.why .sub{font-size:clamp(16px,1.8vw,19px);color:var(--green);font-weight:500;margin:0 auto;max-width:none}
+.why .about{margin:32px auto 0;color:var(--muted);text-align:left}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.stat{background:var(--card);padding:24px;border-radius:6px;display:flex;flex-direction:column}
+.stat .n{font-size:clamp(34px,4.4vw,48px);font-weight:700;color:var(--plum);line-height:1;margin-bottom:10px;white-space:nowrap}
+.stat .d{font-size:15px;margin:0 0 10px}
+.stat .s{font-size:13px;color:var(--muted);margin:auto 0 0}
+.areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.area svg{width:44px;height:44px;margin-bottom:12px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round}
+.area p{font-size:15px;color:#333;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px;direction:rtl}
+.co{direction:ltr;background:var(--card);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:14px;text-decoration:none;color:var(--ink);transition:box-shadow .2s}
+.co .lg{height:64px;display:flex;align-items:center}
+.co:hover,.co:focus-visible{box-shadow:0 2px 14px rgba(0,0,0,.1)}
+.co img{max-height:64px;max-width:min(150px,100%);width:auto;height:auto;border-radius:4px}
+.co b{display:block;font-weight:600;font-size:16px}
+.co span{display:block;font-size:14px;color:var(--muted);line-height:1.4}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.person{display:flex;gap:20px;align-items:flex-start}
+.person img,.person .ph{width:120px;height:120px;border-radius:6px;object-fit:cover;flex:none}
+.person .t{color:var(--plum);font-weight:500;font-size:14px;margin:0 0 10px}
+.person p{font-size:15px}
+.founders{background:var(--ink);color:#eee}
+.founders h2{color:#fff}
+.founders p{font-size:17px}
+.founders a{color:#cc77aa}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:26px;width:auto}
+footer ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(520px,100%);list-style:none;margin:0;padding:0}
+footer li{display:flex;justify-content:center}
+footer ul a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+footer ul a:hover,footer ul a:focus-visible{color:var(--plum)}
+footer svg{width:18px;height:18px;fill:currentColor;flex:none}
+@media(max-width:900px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}.team{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+.stats,.areas{grid-template-columns:minmax(0,1fr)}
+.area{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px;align-items:start}
+.area svg{grid-row:span 2;margin:2px 0 0}
+.person{flex-direction:column;gap:14px}
+.menu{display:block}
+nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:4px max(5vw,16px) 12px}
+nav.open ul{display:flex}
+.no-js .menu{display:none}
+.no-js nav ul{display:flex;position:static;flex-direction:row;flex-wrap:wrap;gap:4px 14px;border:0;padding:0;background:none}
+.no-js nav ul a{padding:4px 0;font-size:14px}
+nav ul a{display:block;padding:12px 0;font-size:16px}
+nav .slot{width:120px}
+.hero{padding-top:24px}
+.hero .mark{margin:8px auto 20px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.co{padding:14px;gap:10px}
+.co .lg{height:48px}
+.co img{max-height:48px}
+.co b{font-size:15px}
+.co span{font-size:13px}
+.stat{padding:20px}
+footer .wrap{flex-direction:column;align-items:center}
+footer ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:4px}
+}
+@media(prefers-reduced-motion:no-preference){.hero .line,.hero .tag{animation:fade .9s ease-out both}.hero .line{animation-delay:.15s}.hero .tag{animation-delay:.3s}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+</style>
 </head>
-<body class="flex flex-col min-h-screen bg-[#eeeeee]">
+<body>
+<nav><div class="wrap">
+  <a href="#top" class="slot" id="slot" aria-label="Lexi Ventures home"><img src="img/wordmark.webp" alt="" width="1120" height="243"></a>
+  <button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <ul id="links">
+    <li><a href="#thesis">Thesis</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#founders">For founders</a></li>
+  </ul>
+</div></nav>
 
-    <nav class="w-full bg-[#eeeeee]/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-300">
-        <div class="w-full py-6 px-6 md:px-12 flex justify-between items-center">
-            <div class="flex items-center">
-                <a href="/" class="hover:opacity-80 transition-opacity">
-                    <img src="LexiVenturesLogo.png" width="706" height="120" alt="Lexi Ventures" class="h-8 md:h-10 w-auto object-contain">
-                </a>
-            </div>
+<header class="band hero" id="top"><div class="wrap">
+  <img class="mark" id="mark" src="img/wordmark.webp" alt="Lexi Ventures" width="1120" height="243">
+  <h1 class="tag">Biology is becoming programmable.</h1>
+  <img class="waves" src="img/waves.webp" alt="Technology waves from 1980 to 2040: computers, web, mobile, AI, and genetics, the newest" width="2000" height="609" fetchpriority="high">
+  <p class="line">Lexi Ventures is a VC firm investing in Seed-stage biotech startups enabled by genetic engineering.</p>
+</div></header>
 
-            <div class="hidden md:flex gap-8 text-sm font-medium text-gray-500">
-                <a href="#portfolio" class="nav-link hover:text-[#590d2e] transition-colors">PORTFOLIO</a>
-                <a href="#team" class="nav-link hover:text-[#590d2e] transition-colors">TEAM</a>
-                <a href="#connect" class="nav-link hover:text-[#590d2e] transition-colors">CONNECT</a>
-            </div>
+<div class="rule" aria-hidden="true"><svg viewBox="0 0 1120 28" preserveAspectRatio="none"><path d="M0 14 C 140 2, 280 2, 420 14 S 700 26, 840 14 S 1050 4, 1120 14" fill="none" stroke="#307030" stroke-width="1.5"/></svg></div>
 
-            <!-- Hamburger: only shown below the md breakpoint, where the links above are hidden -->
-            <button id="menu-toggle" type="button" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false"
-                    class="md:hidden text-gray-600 hover:text-[#590d2e] transition-colors">
-                <svg id="menu-icon-open" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-                <svg id="menu-icon-close" class="w-7 h-7 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-            </button>
-        </div>
+<section class="band why" id="why"><div class="wrap">
+  <p class="big"><span>AI makes design possible,</span> <span>CRISPR makes editing precise.</span></p>
+  <p class="sub"><span>New capabilities.</span> <span>New companies.</span> <span>New markets.</span></p>
+  <p class="about" style="margin-inline:auto">DNA and RNA are digital: each is a sequence of discrete bits. When electronics went from analog to digital, the result was computers, software, and markets that could not have existed before. Reading, writing, and designing genetic sequences will create value on the same scale. Lexi Ventures invests in the products and markets that those abilities make possible.</p>
+</div></section>
 
-        <!-- Mobile dropdown. Keeps md:hidden so it can never appear on desktop, even if left open on resize. -->
-        <div id="mobile-menu" class="hidden md:hidden border-t border-gray-300 px-6 pb-4 text-sm font-medium text-gray-600">
-            <a href="#portfolio" class="nav-link block py-3 hover:text-[#590d2e] transition-colors">PORTFOLIO</a>
-            <a href="#team" class="nav-link block py-3 hover:text-[#590d2e] transition-colors">TEAM</a>
-            <a href="#connect" class="nav-link block py-3 hover:text-[#590d2e] transition-colors">CONNECT</a>
-        </div>
-    </nav>
+<section class="band" id="market" style="padding-top:0"><div class="wrap">
+  <h2>The market</h2>
+  <div class="stats">
+    <div class="stat"><div class="n">$5T</div><p class="d">US health spending, 18% of GDP.</p><p class="s">CMS, 2024</p></div>
+    <div class="stat"><div class="n">$34B</div><p class="d">VC-backed biopharma exits in one quarter, a record.</p><p class="s">PitchBook, Q2 2026</p></div>
+    <div class="stat"><div class="n">$12M</div><p class="d">Median biopharma Seed pre-money.</p><p class="s">PitchBook, Q1 2026</p></div>
+  </div>
+</div></section>
 
-    <header class="w-full bg-white relative">
-        <div class="max-w-7xl mx-auto px-6 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            
-            <div class="z-10 animate-fade-in">
-                <h1 class="font-heading text-5xl md:text-7xl font-bold mb-6 leading-[1.1]">
-                    Genetic Engineering <br/>
-                    <span class="accent-text">Capital.</span>
-                </h1>
-                <p class="text-xl text-gray-700 mb-8 font-light leading-relaxed text-left">
-                    We back the engineers writing the code of life.
-                </p>
-            </div>
+<div class="rule" aria-hidden="true"><svg viewBox="0 0 1120 28" preserveAspectRatio="none"><path d="M0 14 C 140 2, 280 2, 420 14 S 700 26, 840 14 S 1050 4, 1120 14" fill="none" stroke="#307030" stroke-width="1.5"/></svg></div>
 
-            <div class="relative flex justify-center items-center z-10">
-                <img src="cell-watercolor.webp" width="1152" height="649" fetchpriority="high" alt="Genetic Engineering Cell Structure" class="w-full max-w-3xl h-auto object-contain mix-blend-multiply opacity-90">
-            </div>
+<section class="band" id="thesis"><div class="wrap">
+  <h2>Thesis</h2>
+  <div class="areas">
+    <div class="area">
+      <svg viewBox="0 0 44 44"><path d="M4 30 L8 30 L10 18 L13 36 L16 12 L19 30 L22 22 L25 34 L28 8 L31 30 L34 20 L37 30 L40 30"/></svg>
+      <h3>Read</h3><p>Sequencing and 'omics that measure biology at scale.</p>
+    </div>
+    <div class="area">
+      <svg viewBox="0 0 44 44"><path d="M12 4 C 32 14, 12 30, 32 40 M32 4 C 12 14, 32 30, 12 40 M15 10 H29 M15 22 H29 M15 34 H29"/></svg>
+      <h3>Write</h3><p>Synthetic DNA, RNA, proteins, and engineered cells.</p>
+    </div>
+    <div class="area">
+      <svg viewBox="0 0 44 44"><path d="M4 22 H17 M27 22 H40 M17 22 l3 -6 M17 22 l3 6 M27 22 l-3 -6 M27 22 l-3 6 M22 8 V14 M22 30 V36"/></svg>
+      <h3>Edit</h3><p>CRISPR, base editing, and RNA splicing in cells and in patients.</p>
+    </div>
+    <div class="area">
+      <svg viewBox="0 0 44 44"><circle cx="10" cy="12" r="4"/><circle cx="34" cy="10" r="4"/><circle cx="22" cy="24" r="4"/><circle cx="10" cy="36" r="4"/><circle cx="34" cy="34" r="4"/><path d="M13 14 L19 21 M31 12 L25 21 M19 27 L13 33 M25 27 L31 32"/></svg>
+      <h3>Design</h3><p>AI that designs functional sequences.</p>
+    </div>
+  </div>
+</div></section>
 
-        </div>
-    </header>
+<div class="rule" aria-hidden="true"><svg viewBox="0 0 1120 28" preserveAspectRatio="none"><path d="M0 14 C 140 2, 280 2, 420 14 S 700 26, 840 14 S 1050 4, 1120 14" fill="none" stroke="#307030" stroke-width="1.5"/></svg></div>
 
-    <section id="thesis" class="w-full bg-[#eeeeee] py-20 px-6 md:px-12 border-b border-gray-300 relative z-10 overflow-hidden">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-            
-            <div class="text-left z-10">
-                <h2 class="font-heading text-2xl md:text-3xl leading-relaxed text-gray-900 mb-8 font-medium">
-                    We believe the <span class="text-[#590d2e]">genetic engineering</span> revolution will be one of the most value-creating venture categories in the next decade.
-                </h2>
-                <p class="text-lg text-gray-800 leading-loose mb-6">
-                    Biology has turned from science to engineering. Gene tech now allows us to read, write, and edit the code of life with unprecedented precision and scale.
-                </p>
-                <p class="text-lg text-gray-800 leading-loose mb-8">
-                    Gene tech startups aim to cure many of the worst and most expensive diseases, improving happiness and reducing healthcare needs. Other gene tech startups will enable plants and microbes to produce new kinds of products while sustaining the natural environment.
-                </p>
-            </div>
+<section class="band" id="portfolio"><div class="wrap">
+  <h2>Portfolio</h2>
+  <div class="grid">
+    <a class="co" href="https://www.taxatech.com/"><div class="lg"><img src="logos/taxa_technologies_logo.jpeg" alt="" width="200" height="200" loading="lazy"></div><div><b>Taxa Tech</b><span>Engineered skin microbiome</span></div></a>
+    <a class="co" href="https://www.kopra.bio/"><div class="lg"><img src="logos/kopra_bio_logo.jpeg" alt="" width="200" height="200" loading="lazy"></div><div><b>Kopra Bio</b><span>Viral immunotherapy for cancer</span></div></a>
+    <a class="co" href="https://www.glyphic.bio/"><div class="lg"><img src="logos/glyphicbio_logo.jpeg" alt="" width="400" height="400" loading="lazy"></div><div><b>Glyphic Bio</b><span>Single-molecule protein sequencing</span></div></a>
+    <a class="co" href="https://parcelbio.com/"><div class="lg"><img src="logos/parcelbio_logo.jpeg" alt="" width="400" height="400" loading="lazy"></div><div><b>ParcelBio</b><span>Durable mRNA for in vivo CAR-T</span></div></a>
+    <a class="co" href="https://melio.tech/"><div class="lg"><img src="logos/melio_labs_logo_trim.jpeg" alt="" width="165" height="63" loading="lazy"></div><div><b>Melio</b><span>Culture-free infection diagnostics</span></div></a>
+    <a class="co" href="https://nitroduck.tech"><div class="lg"><img src="logos/nitroduck_logo.jpeg" alt="" width="400" height="400" loading="lazy"></div><div><b>Nitroduck</b><span>CRISPR-edited pollen-as-a-service</span></div></a>
+    <a class="co" href="https://syntensor.com/"><div class="lg"><img src="logos/syntensor_logo_trim.jpeg" alt="" width="320" height="255" loading="lazy"></div><div><b>Syntensor</b><span>AI simulation of metabolism</span></div></a>
+    <a class="co" href="https://www.tippingpointbiosciences.com/"><div class="lg"><img src="logos/tippingpoint_trim.jpeg" alt="" width="200" height="47" loading="lazy"></div><div><b>TippingPoint</b><span>Chromatin-targeted drugs for pediatric glioma</span></div></a>
+    <a class="co" href="https://www.kiragenbio.com/"><div class="lg"><img src="logos/kiragenbio_logo.jpeg" alt="" width="400" height="400" loading="lazy"></div><div><b>KiraGen Bio</b><span>Multiplex-edited CAR-T</span></div></a>
+    <a class="co" href="https://crank.bio"><div class="lg"><img src="logos/crank_bio_logo.jpeg" alt="" width="400" height="400" loading="lazy"></div><div><b>Crank Bio</b><span>Guide-RNA gene therapy for Usher syndrome</span></div></a>
+    <a class="co" href="https://www.quickrbio.com/"><div class="lg"><img src="logos/quickrbio_logo_trim.jpeg" alt="" width="200" height="45" loading="lazy"></div><div><b>QUiCKR Bio</b><span>Fast assays of CRISPR edit quality</span></div></a>
+    <a class="co" href="https://www.alkalilabs.com/"><div class="lg"><img src="logos/alkali_labs_logo_trim.jpeg" alt="" width="200" height="58" loading="lazy"></div><div><b>AlkaLi Labs</b><span>Engineered microbes that harvest rare elements</span></div></a>
+  </div>
+</div></section>
 
-            <div class="flex justify-center items-center">
-                <img src="waves.png" width="1280" height="313" loading="lazy" decoding="async" alt="Genetic Waves" class="w-[130%] max-w-none h-auto object-contain">
-            </div>
+<div class="rule" aria-hidden="true"><svg viewBox="0 0 1120 28" preserveAspectRatio="none"><path d="M0 14 C 140 2, 280 2, 420 14 S 700 26, 840 14 S 1050 4, 1120 14" fill="none" stroke="#307030" stroke-width="1.5"/></svg></div>
 
-        </div>
-    </section>
+<section class="band" id="team"><div class="wrap">
+  <h2>Team</h2>
+  <div class="team">
+    <div class="person">
+      <img src="img/jonah.jpg" alt="Jonah Probell" width="240" height="240" loading="lazy">
+      <div>
+        <h3>Jonah Probell</h3>
+        <p class="t">General Partner and Founder</p>
+        <p>Jonah makes Lexi's investment decisions and is a resource to portfolio companies. A Cornell electrical engineer, he worked at 7 startups, co-founded 2, took part in 2 IPOs, and is an inventor on 16 patents.</p>
+        <p><a href="https://www.linkedin.com/in/probell/">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="person">
+      <img src="img/marcus.jpg" alt="Marcus Li" width="240" height="240" loading="lazy">
+      <div>
+        <h3>Marcus Li</h3>
+        <p class="t">Investor (part-time)</p>
+        <p>Marcus is a biologist who works in neuroscience, stem cells, organoids, and sequencing. He trained at Texas A&amp;M, UCSF, and Stanford, and has an extensive network of founders and investors through Nucleate and beyond.</p>
+        <p><a href="https://www.linkedin.com/in/huinanli/">LinkedIn</a></p>
+      </div>
+    </div>
+  </div>
+</div></section>
 
-    <section id="focus" class="w-full bg-white py-24 px-6 border-b border-gray-200">
-        <div class="max-w-7xl mx-auto text-left">
-            <p class="text-lg md:text-xl text-gray-800 leading-relaxed font-medium">
-                Lexi Ventures provides seed funding for US-based companies building around <span class="font-bold text-[#590d2e]">DNA, RNA, Cells, 'Omics</span>.
-            </p>
-        </div>
-    </section>
+<section class="band founders" id="founders"><div class="wrap">
+  <h2>For founders</h2>
+  <p>Lexi Ventures invests in Seed rounds of US startups whose products genetic engineering makes possible. One partner can make fast decisions. Lexi remains available as a broadly capable and non-intrusive resource to its portfolio companies.</p>
+  <p>Send a non-confidential deck to <a href="mailto:jonah@lexi.vc">jonah@lexi.vc</a>.</p>
+  <p>Lexi hosts in-person events for founders, scientists, and investors. See the <a href="https://luma.com/LexiVentures">Luma calendar</a>.</p>
+</div></section>
 
-    <section id="portfolio" class="w-full bg-gray-100 px-6 py-20 md:py-24 relative z-10 border-b border-gray-200">
-        <div class="max-w-7xl mx-auto">
-            <div class="flex items-end justify-between mb-12 border-b border-gray-300 pb-4">
-                <h2 class="font-heading text-3xl font-bold text-gray-900">
-                    Portfolio
-                </h2>
-            </div>
+<footer class="band" style="padding-block:32px"><div class="wrap">
+  <img src="img/wordmark.webp" alt="Lexi Ventures" width="1120" height="243" loading="lazy">
+  <ul>
+    <li><a href="https://www.linkedin.com/company/lexi-ventures/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a></li>
+    <li><a href="https://x.com/lexiventures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.2h1.7L7.4 4.73H5.58z"/></svg>X</a></li>
+    <li><a href="https://lexiventures.substack.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v2.6H4zM4 7.7h16v2.6H4zM4 12.4h16V22l-8-4.5L4 22z"/></svg>Newsletter</a></li>
+    <li><a href="https://luma.com/LexiVentures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3v18H4V4h3zm-1 8v10h12V10z"/></svg>Events</a></li>
+  </ul>
+</div></footer>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/kopra_bio_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="Kopra Bio" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">Kopra Bio</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Immunotherapy</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            Engineering T-cells to eradicate solid tumors without viral vectors.
-                        </p>
-                    </div>
-                </div>
+<script>
+{
+  const mark = document.getElementById('mark'), slot = document.getElementById('slot');
+  const fly = mark.cloneNode(); fly.removeAttribute('id'); fly.className = 'fly'; fly.alt = '';
+  fly.setAttribute('aria-hidden','true'); document.body.appendChild(fly);
+  fly.addEventListener('click', () => scrollTo({top:0, behavior:'smooth'}));
+  let g = null;
+  const measure = () => {
+    const y = scrollY, a = mark.getBoundingClientRect(), b = slot.getBoundingClientRect();
+    g = {x0:a.left, y0:a.top + y, w0:a.width, x1:b.left, y1:b.top - document.querySelector('nav').getBoundingClientRect().top + (b.height - b.width * a.height / a.width) / 2, w1:b.width};
+    fly.style.width = g.w0 + 'px';
+    mark.style.visibility = 'hidden';
+    place();
+  };
+  const place = () => {
+    if (!g || !g.w0) return;
+    const span = Math.max(1, g.y0 - g.y1), raw = Math.min(1, Math.max(0, scrollY / span));
+    const p = matchMedia('(prefers-reduced-motion: reduce)').matches ? (raw < 1 ? 0 : 1) : raw;
+    const x = g.x0 + (g.x1 - g.x0) * p;
+    const k = 1 + (g.w1 / g.w0 - 1) * p;
+    fly.style.transform = `translate(${x}px,${p < 1 ? g.y0 - scrollY : g.y1}px) scale(${k})`;
+    fly.classList.toggle('docked', p >= 1);
+  };
+  const nav = document.querySelector('nav'), menu = document.getElementById('menu');
+  menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
+  document.querySelectorAll('#links a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }));
+  addEventListener('scroll', place, {passive:true});
+  addEventListener('resize', measure);
+  if (mark.complete) measure(); else mark.addEventListener('load', measure);
+  document.fonts && document.fonts.ready.then(measure);
 
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/parcelbio_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="ParcelBio" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">ParcelBio</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">RNA Delivery</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            A programmable "postal service" for mRNA, targeting tissues with 99% accuracy.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/kiragenbio_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="KiraGen" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">KiraGen</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Gene Editing</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            High-fidelity CRISPR tools designed for safer, rapid clinical translation.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/quickrbio_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="QUiCKR Bio" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">QUiCKR Bio</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Tools</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            The quality control layer for gene editing—quantifying safety and off-target effects.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/melio_labs_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="Melio" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">Melio</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Diagnostics</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            Rapid, life-saving pathogen diagnostics for newborns and critical care.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/alkali_labs_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="AlkaLi Labs" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">AlkaLi Labs</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Industrial Bio</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            Biomining platform using microbes to harvest critical minerals from industrial brine.
-                        </p>
-                    </div>
-                </div>
-
-                 <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/glyphicbio_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="Glyphic Bio" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">Glyphic Bio</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Proteomics</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            Next-generation single-molecule protein sequencing to decode the proteome.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/syntensor_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="Syntensor" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">Syntensor</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Computational Bio</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            AI simulation platform predicting clinical trial outcomes and metabolic pathways.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/tippingpoint.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="TippingPoint" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">TippingPoint</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Therapeutics</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            Precision genetic medicines targeting rare and neglected pediatric diseases.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/taxa_technologies_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="Taxa" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">Taxa</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Consumer Bio</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            Bio-engineered consumer products, starting with the world's first active probiotic skincare.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="group bg-white p-8 border border-gray-200 hover:border-[#590d2e] transition-all shadow-sm hover:shadow-xl hover:shadow-[#590d2e]/10 flex flex-row items-start gap-8">
-                    <div class="shrink-0">
-                        <img src="logos/crank_bio_logo.jpeg" width="200" height="200" loading="lazy" decoding="async" alt="Crank Bio" class="h-24 w-24 object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                    </div>
-                    <div>
-                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-1">Crank Bio</h3>
-                        <p class="text-xs font-bold text-[#590d2e] mb-3 uppercase tracking-wider">Rare Disease</p>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            RNA based antisense therapeutics for rare genetic diseases.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="team" class="w-full bg-[#590d2e]/5 py-20 px-6 md:px-12 relative z-10 border-b border-gray-200">
-        <div class="max-w-5xl mx-auto flex flex-col md:flex-row gap-12 items-center">
-            
-            <div class="w-48 h-48 bg-white rounded-full flex-shrink-0 border border-gray-200 flex items-center justify-center text-gray-400 font-bold text-center text-xs overflow-hidden shadow-lg">
-                <img src="Jonah.png" width="384" height="384" loading="lazy" decoding="async" alt="Jonah Probell" class="w-full h-full object-cover">
-            </div>
-
-            <div class="flex-1 text-left">
-                <h2 class="font-heading text-3xl font-bold mb-1">Jonah Probell</h2>
-                <p class="text-[#590d2e] font-bold text-sm mb-6 uppercase tracking-wider">Founder & Managing Partner</p>
-                <p class="text-lg text-gray-700 mb-6 leading-relaxed">
-                    Before founding Lexi Ventures, Jonah held founder, executive, and engineering roles in 7 startups over 25 years. He achieved 2 IPOs, 16 granted patents and wrote 2 books. He has a lifelong interest in science, engineering, economics, philosophy, and innovation.
-                </p>
-
-                <div class="flex justify-start gap-12 border-t border-gray-200/50 pt-6">
-                    <div class="text-center">
-                        <div class="font-heading text-3xl font-bold text-[#590d2e]">25</div>
-                        <div class="text-[10px] text-gray-500 font-bold uppercase">Years</div>
-                    </div>
-                    <div class="text-center">
-                        <div class="font-heading text-3xl font-bold text-[#590d2e]">7</div>
-                        <div class="text-[10px] text-gray-500 font-bold uppercase">Startups</div>
-                    </div>
-                    <div class="text-center">
-                        <div class="font-heading text-3xl font-bold text-[#590d2e]">2</div>
-                        <div class="text-[10px] text-gray-500 font-bold uppercase">IPOs</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="connect" class="w-full py-20 px-6 bg-gray-200 relative z-10">
-        <div class="max-w-4xl mx-auto text-center">
-            <h2 class="font-heading text-2xl font-bold text-gray-900 mb-10">Connect</h2>
-            
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-                
-                <a href="https://lexiventures.substack.com/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-white px-4 py-4 rounded border border-[#FF6719]/30 text-[#FF6719] hover:bg-[#FF6719] hover:text-white shadow-sm hover:shadow-md transition-all">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
-                    <span class="font-bold text-sm">News</span>
-                </a>
-
-                <a href="https://lu.ma/LexiVentures" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-white px-4 py-4 rounded border border-purple-300 text-purple-600 hover:bg-purple-600 hover:text-white shadow-sm hover:shadow-md transition-all">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                    <span class="font-bold text-sm">Coffee</span>
-                </a>
-
-                <a href="https://www.linkedin.com/company/lexi-ventures" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-white px-4 py-4 rounded border border-[#0077b5]/30 text-[#0077b5] hover:bg-[#0077b5] hover:text-white shadow-sm hover:shadow-md transition-all">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                    <span class="font-bold text-sm">Follow</span>
-                </a>
-
-                <a href="https://x.com/lexiventures" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-white px-4 py-4 rounded border border-gray-800/30 text-gray-800 hover:bg-gray-800 hover:text-white shadow-sm hover:shadow-md transition-all">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                    <span class="font-bold text-sm">Engage</span>
-                </a>
-
-                <a href="mailto:hello@lexi.vc" class="flex items-center justify-center gap-2 bg-white px-4 py-4 rounded border border-[#590d2e]/30 text-[#590d2e] hover:bg-[#590d2e] hover:text-white shadow-sm hover:shadow-md transition-all">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                    <span class="font-bold text-sm">Email</span>
-                </a>
-
-            </div>
-        </div>
-    </section>
-
-    <script>
-        // Mobile menu toggle
-        const menuToggle = document.getElementById('menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const iconOpen = document.getElementById('menu-icon-open');
-        const iconClose = document.getElementById('menu-icon-close');
-
-        function setMenuOpen(open) {
-            mobileMenu.classList.toggle('hidden', !open);
-            iconOpen.classList.toggle('hidden', open);
-            iconClose.classList.toggle('hidden', !open);
-            menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-        }
-
-        menuToggle.addEventListener('click', () => {
-            setMenuOpen(mobileMenu.classList.contains('hidden'));
-        });
-
-        // Tapping a link should navigate and then collapse the menu behind it
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => setMenuOpen(false));
-        });
-
-        document.querySelectorAll('.nav-link').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                // Find the target section based on the href (e.g., "#portfolio")
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    // Remove the class to stop the current animation
-                    targetElement.classList.remove('pulse-active');
-                    
-                    // Trigger a "reflow" which forces the browser to recognize the class was removed
-                    void targetElement.offsetWidth;
-                    
-                    // Add the class back to restart the animation
-                    targetElement.classList.add('pulse-active');
-                }
-            });
-        });
-    </script>
+}
+</script>
 </body>
 </html>
